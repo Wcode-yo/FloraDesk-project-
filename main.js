@@ -17,7 +17,7 @@ async function loadPlants() {
         const data = await response.json();
 console.log(data)
         plants = data.plants;
-
+         updateKPI()
         displayPlants(plants);
 
     } catch (error) {
@@ -148,7 +148,8 @@ function displayPlants(list) {
 
     });
 
-}
+}  
+
 
 // Recherche par nom
 function searchplantname(text) {
