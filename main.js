@@ -30,7 +30,7 @@ async function loadPlants() {
 
         displayPlants(plants);
         updateKPI();
-
+        
     } catch (error) {
         console.log(error);
         plantsList.textContent = "Erreur de chargement";
@@ -107,6 +107,7 @@ function displayPlants(list) {
 
             </div>
         `;
+        sortPlants()
     });
 
     // Aucun résultat
@@ -229,6 +230,47 @@ search.addEventListener("input", (e) => {
 category.addEventListener("change", () => {
     searchplantname(search.value);
 });
+
+
+
+
+
+function sortPlants(list) {
+const sort = document.querySelector("#sort");
+
+    // Prix croissant
+    if (sort.value === "price-asc") {
+        list.sort((a, b) => a.price - b.price);
+    }
+
+    // Prix décroissant
+    if (sort.value === "price-desc") {
+        list.sort((a, b) => b.price - a.price);
+    }
+
+    // Quantité croissante
+    if (sort.value === "quantity-asc") {
+        list.sort((a, b) => a.quantity - b.quantity);
+    }
+
+    // Quantité décroissante
+    if (sort.value === "quantity-desc") {
+        list.sort((a, b) => b.quantity - a.quantity);
+    }
+
+    // Nom A-Z
+    if (sort.value === "name-asc") {
+        list.sort((a, b) => a.name.localeCompare(b.name));
+    }
+
+    // Nom Z-A
+    if (sort.value === "name-desc") {
+        list.sort((a, b) => b.name.localeCompare(a.name));
+    }
+
+  
+}
+
 
 
 

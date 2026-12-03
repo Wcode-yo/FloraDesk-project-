@@ -1310,6 +1310,7 @@
       "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
     },
      {
+        
       "id": "plt-120",
       "name": "Souci des Jardins",
       "scientificName": "Calendula officinalis",
@@ -1320,6 +1321,7 @@
       "price": 109.5,
       "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
     }
+    
     
   ]
 }
