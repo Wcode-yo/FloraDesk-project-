@@ -108,7 +108,6 @@ Plan de réalisation sur cinq jours, selon le brief YouCode (du 30 novembre au 4
 
 Les données sont chargées depuis `plants.json` et les modifications sont gérées en mémoire pendant la session. Sans persistance supplémentaire, elles sont perdues au rechargement de la page.
 
-Améliorations possibles : sauvegarde avec `localStorage`, export CSV et suivi des dates d'arrosage.
 
 ## Ressources
 
