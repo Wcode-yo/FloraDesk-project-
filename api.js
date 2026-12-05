@@ -35,8 +35,9 @@ const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${e
 
         // Affichage
         document.querySelector(".city-name").textContent =
-            data.results[0].name + ", " + data.results[0].country;     document.querySelector(".weather-temperature").textContent =
-            m.temperature_2m + " °C";
+            data.results[0].name + ", " + data.results[0].country;    
+         document.querySelector(".weather-temperature").textContent = 
+          m.temperature_2m + " °C";
 
         document.querySelector(".weather-wind").textContent =
             m.wind_speed_10m + " km/h";

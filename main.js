@@ -107,7 +107,7 @@ function displayPlants(list) {
 
             </div>
         `;
-        sortPlants()
+        
     });
 
     // Aucun résultat
@@ -215,6 +215,7 @@ function searchplantname(text) {
         element.category === category.value)
     );
 
+    sortPlants(filtreplant);
 
     displayPlants(filtreplant);
 }
@@ -270,7 +271,9 @@ const sort = document.querySelector("#sort");
 
   
 }
-
+sort.addEventListener("change", () => {
+    searchplantname(search.value);
+});
 
 
 
@@ -334,7 +337,9 @@ function readForm() {
     };
 
     return plant;
+    
 }
+
 
 
 
@@ -348,7 +353,9 @@ form.addEventListener("submit", (e) => {
     form.querySelectorAll("small.text-danger").forEach((error) => {
         error.classList.remove("d-none");
     });
-
+    if (!validateForm()) {
+        return;
+    }
 
     const plant = readForm();
 
@@ -378,7 +385,7 @@ form.addEventListener("submit", (e) => {
     }
 
     searchplantname(search.value);
-
+    
     updateKPI();
 
     form.reset();
