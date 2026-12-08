@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -13,34 +12,54 @@
     <script src="Validation.js" defer></script>
     <script src="kpi.js" defer></script>
     <script src="api.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   
 </head>
 
 <body class="bg-light">
 
     <!-- Navbar -->
-    <header class="bg-dark p-3">
-        <nav class="container d-flex justify-content-between align-items-center flex-wrap">
+   <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
+    <div class="container">
 
-            <img class="logo" src="Logo FloraDesk avec feuille verte (1).png" alt="Logo">
-            <style>
-             .logo{
-               width: 85px;
+       <img class="logo" src="Logo FloraDesk avec feuille verte (1).png" alt="Logo">
+       <style>
+      .logo{
+width: 85px;
+      }
 
+       </style>
 
-             }
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
 
+            <span class="navbar-toggler-icon"></span>
 
-            </style>
+        </button>
 
-            <div class="d-flex gap-3">
-                <a href="#dashboard" class="text-white text-decoration-none">Tableau de bord</a>
-                <a href="#meteo" class="text-white text-decoration-none">Météo</a>
-                <a href="#inventaire" class="text-white text-decoration-none">Inventaire</a>
-            </div>
+        <div class="collapse navbar-collapse" id="navbarNav">
 
-        </nav>
-    </header>
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Accueil</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Plantes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Météo</a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</nav>
 
     <main class="container py-4">
 
