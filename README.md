@@ -60,7 +60,7 @@ Les indicateurs sont calculés à partir des données de l'inventaire et actuali
 
 ```text
 FloraDesk/
-├── FloraDesk.html     # Interface principale
+├── index.html     # Interface principale
 ├── main.js            # Inventaire, CRUD, recherche, filtrage et tri
 ├── Validation.js      # Validation des formulaires
 ├── kpi.js             # Calcul des indicateurs
